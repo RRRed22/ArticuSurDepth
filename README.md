@@ -35,21 +35,21 @@ Our framework is built upon the open-source implementations of [CVCDepth](https:
 
 | Paper Section | Description | Key Functions | File |
 |:---|:---|---|:---:|
-| **§4.1** | Cross-vehicle spatial context enrichment | `compute_each_relative_cam_poses` <br> `compute_pose_s_st` | [articu_pose.py](Code/articu_pose.py) <br> [view_rendering.py](Code/view_rendering.py) |
-| **§4.2** | Cross-view surface normal consistency | `surface_norm_like_photo` <br> `compute_norm_consis_like_photo` <br> `compute_norm_consistency_sp` | [view_rendering.py](Code/view_rendering.py) <br> [base_loss.py](Code/base_loss.py) <br> [base_loss.py](Code/base_loss.py) |
-| **§4.3** | Ground plane-aware camera height regularization | `cal_ground_mask` <br> `cal_cam_height` <br> `cam_height_loss` | [view_rendering.py](Code/view_rendering.py) <br> [view_rendering.py](Code/view_rendering.py) <br> [base_loss.py](Code/base_loss.py) |
-| **§4.4** | Pose estimation & cross-vehicle pose consistency | `cross_vehicle_pose_consistency` | [base_loss.py](Code/base_loss.py) |
-| — | All loss composition | `MultiCamLoss.forward` | [loss.py](Code/loss.py) |
+| **§4.1** | Cross-vehicle spatial context enrichment | `compute_each_relative_cam_poses` <br> `compute_pose_s_st` | [articu_pose.py](code/articu_pose.py) <br> [view_rendering.py](code/view_rendering.py) |
+| **§4.2** | Cross-view surface normal consistency | `surface_norm_like_photo` <br> `compute_norm_consis_like_photo` <br> `compute_norm_consistency_sp` | [view_rendering.py](code/view_rendering.py) <br> [base_loss.py](code/base_loss.py) <br> [base_loss.py](code/base_loss.py) |
+| **§4.3** | Ground plane-aware camera height regularization | `cal_ground_mask` <br> `cal_cam_height` <br> `cam_height_loss` | [view_rendering.py](code/view_rendering.py) <br> [view_rendering.py](code/view_rendering.py) <br> [base_loss.py](code/base_loss.py) |
+| **§4.4** | Pose estimation & cross-vehicle pose consistency | `cross_vehicle_pose_consistency` | [base_loss.py](code/base_loss.py) |
+| — | All loss composition | `MultiCamLoss.forward` | [loss.py](code/loss.py) |
 
 ### File Overview
 
 | File | Description |
 |:---|:---|
-| [loss.py](Code/loss.py) | **Main loss class** (`MultiCamLoss`) that composes all loss terms (reprojection, smoothness, spatial, spatio-temporal, surface normal, camera height, and cross-vehicle pose consistency). |
-| [base_loss.py](Code/base_loss.py) | **Base loss implementations** including photometric reprojection, edge-aware smoothness, spatial/spatio-temporal consistency, depth consistency, surface normal consistency, camera height loss, and cross-vehicle pose consistency. |
-| [view_rendering.py](Code/view_rendering.py) | **View rendering & warping pipeline** — depth-to-image warping, spatial/spatio-temporal overlap rendering, surface normal estimation, ground mask computation, and camera height calculation. |
-| [articu_pose.py](Code/articu_pose.py) | **Articulated vehicle pose** — cross-vehicle relative pose computation, spatial/spatio-temporal pose estimation for multi-camera setups on articulated vehicles. |
-| [surface_norm.py](Code/surface_norm.py) | **Surface normal estimation** from 3D camera points using local neighborhood cross-product and sign alignment. |
+| [loss.py](code/loss.py) | **Main loss class** (`MultiCamLoss`) that composes all loss terms (reprojection, smoothness, spatial, spatio-temporal, surface normal, camera height, and cross-vehicle pose consistency). |
+| [base_loss.py](code/base_loss.py) | **Base loss implementations** including photometric reprojection, edge-aware smoothness, spatial/spatio-temporal consistency, depth consistency, surface normal consistency, camera height loss, and cross-vehicle pose consistency. |
+| [view_rendering.py](code/view_rendering.py) | **View rendering & warping pipeline** — depth-to-image warping, spatial/spatio-temporal overlap rendering, surface normal estimation, ground mask computation, and camera height calculation. |
+| [articu_pose.py](code/articu_pose.py) | **Articulated vehicle pose** — cross-vehicle relative pose computation, spatial/spatio-temporal pose estimation for multi-camera setups on articulated vehicles. |
+| [surface_norm.py](code/surface_norm.py) | **Surface normal estimation** from 3D camera points using local neighborhood cross-product and sign alignment. |
 
 ---
 
