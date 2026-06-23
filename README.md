@@ -1,4 +1,10 @@
 # Cross-Vehicle Geometry Consistency for Self-Supervised Surround Depth Estimation on Articulated Vehicles
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2604.02639"><img src="https://img.shields.io/badge/arXiv-2601.05839-b31b1b.svg" alt="arXiv"></a>
+</p>
+
+
 > **Self-supervised surround depth estimation** on two articulated vehicles via cross-vehicle geometry consistency, surface normal consistency, camera height regularization, and cross-vehicle pose consistency.
 <p align="center">
   <img src="gif/abstract.png" width="90%" alt="Surround depth estimation visualization with LiDAR point clouds"/>
